@@ -1,6 +1,6 @@
  👋 Hi, I'm Vishal Kumar Pandey
 
- 💻 Software Developer | PHP Laravel Developer | Full Stack Developer
+ 💻 Software Developer | Full Stack Developer
 
 - 🔭 I'm currently working as an Associate Software Engineer at UNI Business Solutions.
 - 🌱 I have 1.8 years of experience in building scalable web applications and REST APIs.
